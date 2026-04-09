@@ -1,0 +1,57 @@
+.skeleton-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.skeleton-image {
+  width: 100%;
+  padding-top: 65%;
+  background: var(--surface2);
+  position: relative;
+  overflow: hidden;
+}
+
+.skeleton-image::after,
+.skeleton-line::after,
+.skeleton-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255,255,255,0.05) 50%,
+    transparent 100%
+  );
+  background-size: 400px 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeleton-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skeleton-line {
+  height: 12px;
+  background: var(--surface2);
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+}
+
+.line-title { width: 80%; height: 15px; }
+.line-subtitle { width: 55%; }
+
+.skeleton-btn {
+  height: 36px;
+  background: var(--surface2);
+  border-radius: var(--radius-sm);
+  margin-top: 4px;
+  position: relative;
+  overflow: hidden;
+}
