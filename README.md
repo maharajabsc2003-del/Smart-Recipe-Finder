@@ -1,7 +1,4 @@
 # 🍳 Flavour Finder — Smart Recipe Search App
-
-A modern, fully-featured recipe finder built with React. No backend or API key needed!
-
 ## Features
 - 🔍 Search any recipe by name or ingredient
 - 🎲 Featured random recipes on the home page
@@ -12,4 +9,4 @@ A modern, fully-featured recipe finder built with React. No backend or API key n
 - ⚡ Skeleton loading states
 
 
-
+Live Preview --> https://recipe-finder-mr.netlify.app/
